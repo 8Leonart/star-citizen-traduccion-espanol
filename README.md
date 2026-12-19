@@ -1,7 +1,7 @@
 # Star Citizen en Español (España) y Catalán — `global.ini` traducido con planos y recompensas
 
 **Traducción al español de Star Citizen (LIVE y PTU)**: un único archivo
-`global.ini` con **~90.000 textos traducidos** (menús, misiones, objetos, naves,
+`global.ini` con **~99.500 textos traducidos** (menús, misiones, objetos, naves,
 HUD, contratos), más **planos (blueprints), reputación y recompensas de
 misiones** en cada contrato. Incluye también **traducción al catalán**.
 Instalación en 1 minuto: copia la carpeta `data` y `user.cfg` en `StarCitizen\LIVE`.
